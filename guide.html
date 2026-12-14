@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>模型配置教程 · 塔罗入门课</title><link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="guide">
+  <header class="site-header">
+    <div class="brand"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="8"/><path d="M12 4v16M4 12h16"/></svg></span><span>塔罗入门课</span></div>
+    <nav class="nav"><a href="index.html">首页</a><a href="progress.html">学习进度</a><a href="cards.html">牌卡学习</a><a href="challenge.html">闯关练习</a><a href="daily.html">每日抽牌</a></nav>
+    <div class="auth-box"><a class="settings-link" href="settings.html">设置</a></div>
+  </header>
+  <main class="wrap">
+    <div class="section-title"><div><div class="eyebrow">使用教程</div><h2>模型配置说明</h2></div><p>填自己的免费 API Key，解锁 AI 解读</p></div>
+
+    <section class="result-card">
+      <h3 style="margin-top:0">一、为什么需要自己填 Key</h3>
+      <p>本站不提供统一的云模型，也不消耗任何平台积分。AI 深度解读、闯关陪练这些进阶功能，都由<strong>你自己的模型服务商</strong>提供，费用或免费额度归你自己所有。</p>
+      <p>不填 Key 也完全能用：抽牌、看牌义、闯关、每日练习都走本地原创模板，不会卡住。想让解读更灵活时，再按下面的步骤填一个免费 Key。</p>
+      <p>配置入口：任意页面右上角点「设置」，选服务商 → 填 Key → 保存。</p>
+    </section>
+
+    <section class="result-card" style="margin-top:18px">
+      <h3 style="margin-top:0">二、各服务商填法</h3>
+      <table style="width:100%;border-collapse:collapse;font-size:13px">
+        <tr><th style="text-align:left;padding:8px;border-bottom:1px solid var(--line)">服务商</th><th style="text-align:left;padding:8px;border-bottom:1px solid var(--line)">Base URL</th><th style="text-align:left;padding:8px;border-bottom:1px solid var(--line)">模型名示例</th><th style="text-align:left;padding:8px;border-bottom:1px solid var(--line)">费用</th></tr>
+        <tr><td style="padding:8px;border-bottom:1px solid var(--line)">Groq</td><td style="padding:8px;border-bottom:1px solid var(--line)">https://api.groq.com/openai/v1</td><td style="padding:8px;border-bottom:1px solid var(--line)">qwen/qwen3.8-27b</td><td style="padding:8px;border-bottom:1px solid var(--line)">免费额度</td></tr>
+        <tr><td style="padding:8px;border-bottom:1px solid var(--line)">OpenRouter</td><td style="padding:8px;border-bottom:1px solid var(--line)">https://openrouter.ai/api/v1</td><td style="padding:8px;border-bottom:1px solid var(--line)">meta/llama-3.3-70b-instruct:free</td><td style="padding:8px;border-bottom:1px solid var(--line)">免费额度</td></tr>
+        <tr><td style="padding:8px;border-bottom:1px solid var(--line)">Gemini</td><td style="padding:8px;border-bottom:1px solid var(--line)">留空</td><td style="padding:8px;border-bottom:1px solid var(--line)">gemini-2.5-flash</td><td style="padding:8px;border-bottom:1px solid var(--line)">免费额度</td></tr>
+        <tr><td style="padding:8px;border-bottom:1px solid var(--line)">DeepSeek</td><td style="padding:8px;border-bottom:1px solid var(--line)">https://api.deepseek.com</td><td style="padding:8px;border-bottom:1px solid var(--line)">deepseek-flash</td><td style="padding:8px;border-bottom:1px solid var(--line)">按量，约 ¥0.003/次</td></tr>
+        <tr><td style="padding:8px">自定义</td><td style="padding:8px">按服务商文档填</td><td style="padding:8px">按服务商文档填</td><td style="padding:8px">按服务商定价</td></tr>
+      </table>
+      <p style="font-size:12px;color:var(--ink-soft)">选服务商时会自动填好 Base URL 和示例模型名，你只需补 API Key。模型名可能更新，若报“模型不存在”，去服务商控制台换一个当前可用的名字。</p>
+    </section>
+
+    <section class="result-card" style="margin-top:18px">
+      <h3 style="margin-top:0">三、申请 Key 的位置</h3>
+      <p>Groq：console.groq.com/keys　·　OpenRouter：openrouter.ai/keys　·　Gemini：aistudio.google.com/app/apikey　·　DeepSeek：platform.deepseek.com</p>
+      <p>大多数免费额度不需要信用卡，但可能有每分钟请求数或每日次数限制。日常使用，Groq 和 OpenRouter 的免费额度最常用。</p>
+    </section>
+
+    <section class="result-card" style="margin-top:18px">
+      <h3 style="margin-top:0">四、DeepSeek 单次大概花多少</h3>
+      <p>若你选 DeepSeek（按量付费），一次练习大约输入 1200 token、输出 500 token：</p>
+      <p>· <strong>deepseek-flash</strong>：闲时约 ¥0.003 / 次，高峰约 ¥0.006 / 次<br>· <strong>deepseek-v4-pro</strong>：闲时约 ¥0.012 / 次，高峰约 ¥0.024 / 次</p>
+      <p style="font-size:12px;color:var(--ink-soft)">高峰为北京时间工作日 9:00–12:00、14:00–18:00；其余时间闲时价。实际以 DeepSeek 官方定价为准。</p>
+    </section>
+
+    <section class="result-card" style="margin-top:18px">
+      <h3 style="margin-top:0">五、安全提醒</h3>
+      <p>API Key 只保存在<strong>你当前浏览器</strong>的本地存储里，不会上传到本站服务器，也不会被其他使用这网站的人看到。每个人各填各的 Key，费用由各自的服务商承担。</p>
+      <p>这个做法只适合原型和个人 / 小范围分享。如果以后要公开售卖，必须改成后端代理来隐藏 Key——否则任何人打开页面都能读到 Key。这一步在正式上线前需要单独处理。</p>
+      <p>AI 调用失败、没填 Key、或额度用完时，每日抽牌和闯关会自动回退到本地模板，练习不中断。</p>
+    </section>
+
+    <div class="notice" style="margin-top:24px"><a href="index.html">返回首页</a></div>
+  </main>
+  <footer class="footer">塔罗入门课 · 模型配置教程</footer>
+  <script src="handbook.js"></script><script src="images.js"></script><script src="data.js"></script><script src="app.js"></script>
+</body>
+</html>

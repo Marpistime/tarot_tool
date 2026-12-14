@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>闯关练习 · 塔罗入门课</title><link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="challenge">
+  <header class="site-header">
+    <div class="brand"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="8"/><path d="M12 4v16M4 12h16"/></svg></span><span>塔罗入门课</span></div>
+    <nav class="nav"><a href="index.html">首页</a><a href="progress.html">学习进度</a><a href="cards.html">牌卡学习</a><a class="active" href="challenge.html">闯关练习</a><a href="daily.html">每日抽牌</a></nav>
+    <div class="auth-box"><a class="settings-link" href="settings.html">设置</a></div>
+  </header>
+  <main class="wrap">
+    <div class="section-title"><div><div class="eyebrow">阶段六 · 闯关</div><h2>闯关练习</h2></div><p>四类题型，从单张牌意到牌阵综合解盘</p></div>
+
+    <div id="practiceHome">
+      <div class="practice-entries">
+        <button class="practice-entry" data-mode="easy"><span class="pe-tag">156 题</span><h3>简单题</h3><p>单张牌意 · 单选与判断，检验对每张牌的记忆与理解。</p><span class="pe-go">进入练习 →</span></button>
+        <button class="practice-entry" data-mode="mediumChoice"><span class="pe-tag">120 题</span><h3>中等题 · 选择</h3><p>多牌综合解读 · 选择题，判断组合牌意是否读对。</p><span class="pe-go">进入练习 →</span></button>
+        <button class="practice-entry" data-mode="mediumEssay"><span class="pe-tag">80 题</span><h3>中等题 · 简答</h3><p>两牌对照辨析 · 自己写解读，再对照参考答案。</p><span class="pe-go">进入练习 →</span></button>
+        <button class="practice-entry" data-mode="hard"><span class="pe-tag">120 题</span><h3>困难题</h3><p>牌阵综合解盘 · 含牌面与位置，自己解盘后对照。</p><span class="pe-go">进入练习 →</span></button>
+      </div>
+      <div class="notice" style="margin-top:24px">选择题选完即显示对错与解析；简答题自己作答后对照参考答案，系统不判分。每次练习的题数可在右上角「设置」里调整。</div>
+    </div>
+
+    <div id="practiceBox" style="display:none"></div>
+  </main>
+  <footer class="footer">塔罗入门课 · 学习原型</footer>
+  <div class="panel-backdrop" id="panelBackdrop"></div><aside class="panel" id="panel"><div id="panelBody"></div></aside>
+<script src="bank.js"></script><script src="handbook.js"></script><script src="images.js"></script><script src="data.js"></script><script src="app.js"></script>
+</body>
+</html>

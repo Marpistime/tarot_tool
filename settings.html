@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>设置 · 塔罗入门课</title><link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="settings">
+  <header class="site-header">
+    <div class="brand"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="8"/><path d="M12 4v16M4 12h16"/></svg></span><span>塔罗入门课</span></div>
+    <nav class="nav"><a href="index.html">首页</a><a href="progress.html">学习进度</a><a href="cards.html">牌卡学习</a><a href="challenge.html">闯关练习</a><a href="daily.html">每日抽牌</a></nav>
+    <div class="auth-box"><a class="settings-link active" href="settings.html">设置</a></div>
+  </header>
+  <main class="wrap settings-page">
+    <div class="section-title"><div><div class="eyebrow">偏好与配置</div><h2>设置</h2></div><p>题量、模块显示、答题记录与模型接口</p></div>
+
+    <section class="result-card">
+      <h3 style="margin-top:0">每次练习的题数</h3>
+      <label class="cfg-label">选择题类（简单题、中等题·选择）</label>
+      <select id="choiceCount"><option value="5">5 题</option><option value="10">10 题</option><option value="20">20 题</option><option value="custom">自定义</option></select>
+      <input id="choiceCustom" type="number" min="1" max="200" placeholder="自定义题数" class="cfg-input">
+      <label class="cfg-label">简答/困难类（中等题·简答、困难题）</label>
+      <select id="essayCount"><option value="1">1 题</option><option value="2">2 题</option><option value="3">3 题</option><option value="custom">自定义</option></select>
+      <input id="essayCustom" type="number" min="1" max="50" placeholder="自定义题数" class="cfg-input">
+      <p class="quote">选“自定义”时，以输入框里的数字为准。</p>
+    </section>
+
+    <section class="result-card" style="margin-top:18px">
+      <h3 style="margin-top:0">学习进度页 · 模块显示</h3>
+      <p class="quote" style="margin-top:0">用 ↑ ↓ 调整顺序，勾选控制是否显示；保存后刷新生效。</p>
+      <div id="moduleOrderList">
+        <div class="module-order-row" data-mod="month"><span class="mod-grip">≡</span><span>按月显示（日历热力图）</span><button type="button" class="mod-move" data-dir="up">↑</button><button type="button" class="mod-move" data-dir="down">↓</button><input type="checkbox" id="modMonth" checked></div>
+        <div class="module-order-row" data-mod="week"><span class="mod-grip">≡</span><span>按周显示（每日柱状图）</span><button type="button" class="mod-move" data-dir="up">↑</button><button type="button" class="mod-move" data-dir="down">↓</button><input type="checkbox" id="modWeek" checked></div>
+        <div class="module-order-row" data-mod="progress"><span class="mod-grip">≡</span><span>学习进度条（五条进度）</span><button type="button" class="mod-move" data-dir="up">↑</button><button type="button" class="mod-move" data-dir="down">↓</button><input type="checkbox" id="modProgress" checked></div>
+        <div class="module-order-row" data-mod="daily"><span class="mod-grip">≡</span><span>每日学习记录（最近 7 天）</span><button type="button" class="mod-move" data-dir="up">↑</button><button type="button" class="mod-move" data-dir="down">↓</button><input type="checkbox" id="modDaily" checked></div>
+      </div>
+    </section>
+
+    <section class="result-card" style="margin-top:18px">
+      <h3 style="margin-top:0">答题记录</h3>
+      <p>已答过的题会记录在本机，练习时会标记“已答”。重置后可以重新练习全部题目。</p>
+      <p id="answeredStat" class="quote">当前已答 0 题</p>
+      <button class="btn secondary" id="resetAnswered">重置答题记录</button>
+    </section>
+
+    <section class="result-card" style="margin-top:18px">
+      <h3 style="margin-top:0">AI 解读（自己的 API Key）</h3>
+      <p class="quote">本站不提供统一云模型。填写你自己的免费 API Key 后，AI 深度解读与陪练才可用；未配置或失败时自动用本地模板。Key 只保存在本机浏览器。</p>
+      <label class="cfg-label">服务商</label>
+      <select id="provider"><option value="groq">Groq（免费额度）</option><option value="openrouter">OpenRouter（免费额度）</option><option value="gemini">Gemini（免费额度）</option><option value="deepseek">DeepSeek（按量付费）</option><option value="custom">自定义 OpenAI 兼容</option></select>
+      <label class="cfg-label">Base URL</label>
+      <input id="baseUrl" class="cfg-input" placeholder="https://api.groq.com/openai/v1">
+      <label class="cfg-label">API Key</label>
+      <input id="apiKey" type="password" class="cfg-input" placeholder="只保存在本机浏览器">
+      <label class="cfg-label">模型名</label>
+      <input id="model" class="cfg-input" placeholder="qwen/qwen3.8-27b">
+      <a class="btn ghost" href="guide.html" target="_blank" style="margin-top:10px;display:inline-block">查看配置教程</a>
+    </section>
+
+    <div style="margin-top:20px"><button class="btn" id="saveSettings">保存设置</button> <a class="btn secondary" href="index.html">返回首页</a></div>
+    <p id="saveMsg" class="quiz-feedback" style="margin-top:10px"></p>
+  </main>
+  <footer class="footer">塔罗入门课 · 设置</footer>
+<script src="bank.js"></script><script src="handbook.js"></script><script src="images.js"></script><script src="data.js"></script><script src="app.js"></script>
+</body>
+</html>

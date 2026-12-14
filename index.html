@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>塔罗入门课 · 从零开始</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <div class="brand"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="8"/><path d="M12 4v16M4 12h16"/></svg></span><span>塔罗入门课</span></div>
+    <nav class="nav">
+      <a class="active" href="index.html">首页</a>
+      <a href="progress.html">学习进度</a>
+      <a href="cards.html">牌卡学习</a>
+      <a href="challenge.html">闯关练习</a>
+      <a href="daily.html">每日抽牌</a>
+    </nav>
+    <div class="auth-box"><a class="settings-link" href="settings.html">设置</a></div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <div class="eyebrow">从零开始 · 对话式学习</div>
+        <h1>把 78 张牌，<br>变成你自己的语言</h1>
+        <p>按“大牌 → 四元素 → 小牌 → 单张精讲 → 常见牌阵 → 闯关练习”的顺序学习，每天抽一张牌，把学到的东西真正用起来。</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn" id="startBtn">开始学习</button><a class="btn secondary" href="daily.html">今日抽牌</a></div>
+      </div>
+      <div class="hero-art"><div class="hero-card"><img class="rws-img" style="max-width:150px" src="assets/cards/0m.jpg" alt="愚者"><span>第一步 · 愚者</span></div></div>
+    </section>
+
+    <div class="section-title"><h2>六阶段学习路径</h2><p>文字由作者自行整理原创，牌面为 1909 年公版韦特塔罗（可商用）</p></div>
+    <section class="stages">
+      <div class="stage"><div class="num">01</div><h3>认识大牌</h3><p>22 张大阿卡纳，从 0 愚者到 21 世界，建立故事线。</p><span class="tag">入门 · 22 张</span></div>
+      <div class="stage"><div class="num">02</div><h3>四元素属性</h3><p>火、水、风、土，理解四种小牌各自的能量。</p><span class="tag">基础 · 4 组</span></div>
+      <div class="stage"><div class="num">03</div><h3>四种小牌</h3><p>权杖、圣杯、宝剑、星币，逐组认识 56 张牌。</p><span class="tag">基础 · 56 张</span></div>
+      <div class="stage"><div class="num">04</div><h3>单张精讲</h3><p>结合牌面看正位、逆位、问题类型与练习提示。</p><span class="tag">精讲</span></div>
+      <div class="stage"><div class="num">05</div><h3>常见牌阵</h3><p>单张、三张、关系、事业与简化凯尔特十字。</p><span class="tag">应用</span></div>
+      <div class="stage"><div class="num">06</div><h3>闯关练习</h3><p>简单、中等、困难三档，检验并巩固所学。</p><span class="tag">练习</span></div>
+    </section>
+
+    <div class="notice" style="margin-top:24px">牌面采用 1909 年韦特塔罗体系公版图案，已进入公有领域、可商用；课程文字、题目与解读均由作者自行整理原创。学习进度与每日记录请到「学习进度」页查看。</div>
+  </main>
+  <footer class="footer">塔罗入门课 · 学习原型</footer>
+  <div class="panel-backdrop" id="panelBackdrop"></div><aside class="panel" id="panel"><div id="panelBody"></div></aside>
+<script src="bank.js"></script><script src="handbook.js"></script><script src="images.js"></script><script src="data.js"></script><script src="app.js"></script>
+</body>
+</html>

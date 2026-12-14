@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>学习进度 · 塔罗入门课</title><link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="progress">
+  <header class="site-header">
+    <div class="brand"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="8"/><path d="M12 4v16M4 12h16"/></svg></span><span>塔罗入门课</span></div>
+    <nav class="nav"><a href="index.html">首页</a><a class="active" href="progress.html">学习进度</a><a href="cards.html">牌卡学习</a><a href="challenge.html">闯关练习</a><a href="daily.html">每日抽牌</a></nav>
+    <div class="auth-box"><a class="settings-link" href="settings.html">设置</a></div>
+  </header>
+  <main class="wrap">
+    <div class="section-title"><div><div class="eyebrow">学习追踪</div><h2>学习进度</h2></div><p>看得到积累，也看得到每天的坚持</p></div>
+
+    <section class="module-card" id="moduleMonth">
+      <div class="module-head"><div><h3>按月显示</h3><p>日历热力图 · 颜色越深，当天学得越多</p></div><div class="month-nav"><button id="monthPrev">‹</button><span id="monthLabel"></span><button id="monthNext">›</button></div></div>
+      <div class="heatmap" id="monthHeatmap"></div>
+      <div class="heat-legend"><span>少</span><i class="hl h0"></i><i class="hl h1"></i><i class="hl h2"></i><i class="hl h3"></i><i class="hl h4"></i><span>多</span></div>
+    </section>
+
+    <section class="module-card" id="moduleWeek">
+      <div class="module-head"><div><h3>按周显示</h3><p>本周每天的学习量对比</p></div><div class="month-nav"><button id="weekPrev">‹</button><span id="weekLabel"></span><button id="weekNext">›</button></div></div>
+      <div class="week-chart" id="weekChart"></div>
+    </section>
+
+    <section class="module-card" id="moduleProgress">
+      <div class="module-head"><div><h3>学习进度</h3><p>大牌、小牌、四元素、牌阵与闯关</p></div></div>
+      <div class="progress-box" style="box-shadow:none">
+        <div class="progress-head"><span>大牌进度</span><span id="majorLabel">0 / 22</span></div><div class="progress-track"><div class="progress-fill" id="majorFill"></div></div>
+        <div class="progress-head" style="margin-top:12px"><span>小牌进度</span><span id="minorLabel">0 / 56</span></div><div class="progress-track"><div class="progress-fill" id="minorFill"></div></div>
+        <div class="progress-head" style="margin-top:12px"><span>四元素进度</span><span id="elementLabel">0 / 4</span></div><div class="progress-track"><div class="progress-fill" id="elementFill"></div></div>
+        <div class="progress-head" style="margin-top:12px"><span>牌阵进度</span><span id="spreadLabel">0 / 8</span></div><div class="progress-track"><div class="progress-fill" id="spreadFill"></div></div>
+        <div class="progress-head" style="margin-top:12px"><span>闯关进度</span><span id="challengeLabel">0 / 476</span></div><div class="progress-track"><div class="progress-fill" id="challengeFill"></div></div>
+      </div>
+    </section>
+    <section class="module-card" id="moduleDaily">
+      <div class="module-head"><div><h3>每日学习记录</h3><p>最近 7 天的学习情况</p></div><span id="streakLabel" class="streak-pill">连续 0 天</span></div>
+      <div class="study-log-grid" id="studyLog"></div>
+      <p class="study-log-note">按你设备上的日期记录，数据只保存在这台设备的浏览器里。</p>
+    </section>
+
+    <div class="notice" style="margin-top:24px">所有记录只保存在这台设备的浏览器里。想改变模块的显示，到右上角「设置」里调整。</div>
+  </main>
+  <footer class="footer">塔罗入门课 · 学习进度</footer>
+  <div class="panel-backdrop" id="panelBackdrop"></div><aside class="panel" id="panel"><div id="panelBody"></div></aside>
+<script src="bank.js"></script><script src="handbook.js"></script><script src="images.js"></script><script src="data.js"></script><script src="app.js"></script>
+</body>
+</html>

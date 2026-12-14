@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>每日抽牌 · 塔罗入门课</title><link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="daily">
+  <header class="site-header">
+    <div class="brand"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="8"/><path d="M12 4v16M4 12h16"/></svg></span><span>塔罗入门课</span></div>
+    <nav class="nav"><a href="index.html">首页</a><a href="progress.html">学习进度</a><a href="cards.html">牌卡学习</a><a href="challenge.html">闯关练习</a><a class="active" href="daily.html">每日抽牌</a></nav>
+    <div class="auth-box"><a class="settings-link" href="settings.html">设置</a></div>
+  </header>
+  <main class="wrap">
+    <div class="section-title"><div><div class="eyebrow">阶段六 · 每日练习</div><h2>今日抽牌</h2></div><p>自用提问，也做每日练习 · 全部 8 种牌阵</p></div>
+    <div class="mode-switch">
+      <button class="mode-btn active" data-mode="self">自用模式</button>
+      <button class="mode-btn" data-mode="practice">练习模式</button>
+      <span class="mode-hint" id="modeHint">自用：抽牌后直接看解读</span>
+    </div>
+    <div class="daily-layout">
+      <section class="control-card">
+        <label for="question">想问的问题</label>
+        <div class="question-row"><input id="question" type="text" maxlength="60" placeholder="留空则随机生成一个问题"><button class="btn ghost" id="randomQBtn" title="随机填入一个问题">🎲 随机</button></div>
+        <div class="random-feedback" id="randomFeedback"></div>
+        <label for="spread">牌阵</label><select id="spread"></select>
+        <button class="btn" id="drawBtn">抽牌并解读</button>
+        <p style="font-size:12px;color:var(--ink-soft);margin:12px 0 0">AI 深度解读需在设置里填自己的免费 API Key；未配置或调用失败时自动用本地模板。</p>
+      </section>
+      <section class="result-card" id="result"><div class="empty">选好问题和牌阵，点“抽牌并解读”开始。</div></section>
+    </div>
+    <div class="section-title" style="margin-top:34px"><h2 style="font-size:20px">抽牌记录</h2><button class="btn ghost" id="clearHistory">清空当前记录</button></div>
+    <div class="history-tabs"><button class="history-tab active" data-mode="self">自用记录</button><button class="history-tab" data-mode="practice">练习记录</button></div>
+    <section class="result-card" id="history"></section>
+    <div class="notice" style="margin-top:24px">两种模式的记录分开保存，各保留最近 12 条，只在这台设备的浏览器里。牌面采用 1909 年韦特塔罗体系公版图案，已进入公有领域、可商用。</div>
+  </main>
+  <footer class="footer">塔罗入门课 · 学习原型</footer>
+  <div class="panel-backdrop" id="panelBackdrop"></div><aside class="panel" id="panel"><div id="panelBody"></div></aside>
+<script src="bank.js"></script><script src="handbook.js"></script><script src="images.js"></script><script src="data.js"></script><script src="app.js"></script>
+</body>
+</html>
