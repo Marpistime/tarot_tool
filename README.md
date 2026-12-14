@@ -6,7 +6,8 @@
 
 > 不注册、不登录、不填任何 API Key，全部学习功能可用。AI 深度解读是可选增强，用户自备 Key，不填就走内置模板。
 
-**在线演示（GitHub Pages）：** <https://marpistime.github.io/tarot_tool/> —— `*.github.io` 在国内直连可能受限，打不开时请本地双击 `index.html`。
+**在线演示：** <https://tarot-tool-site.pages.dev/> （Cloudflare Pages，国内可直连）  
+**备用：** <https://marpistime.github.io/tarot_tool/> · 本地双击 `index.html`（`*.github.io` 在国内直连不稳定）
 
 ---
 
